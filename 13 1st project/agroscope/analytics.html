@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriSense - Analytics</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/global.css">
+<link rel="stylesheet" href="assets/css/header.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/analytics.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="main-header">
+  <div class="brand">AgriSense</div>
+
+  <nav class="nav-menu">
+    <a href="index.html" class="nav-link">Dashboard</a>
+    <a href="analytics.html" class="nav-link">Analytics</a>
+    <a href="crop.html" class="nav-link">Crop Intelligence</a>
+    <a href="field.html" class="nav-link">Field Management</a>
+    <a href="settings.html" class="nav-link">Settings</a>
+  </nav>
+
+  <div class="right-section">
+    <div>📊</div>
+    <div class="avatar">JD</div>
+  </div>
+</header>
+
+<main class="container">
+
+<h1>Analytics</h1>
+<p class="subtitle">Historical data and trends</p>
+
+<!-- SUMMARY CARDS -->
+<div class="grid-4 section">
+
+  <div class="card summary">
+    <h4>Soil Moisture</h4>
+    <h2><span id ="soil"></span>%
+    </h2>
+    <span class="positive">+3.2%</span>
+  </div>
+
+  <div class="card summary green-border">
+    <h4>Water Saved</h4>
+    <h2>1,245L</h2>
+    <span class="positive">+12%</span>
+  </div>
+
+  <div class="card summary purple-border">
+    <h4>Yield Increase</h4>
+    <h2>18%</h2>
+    <span class="positive">+5%</span>
+  </div>
+
+  <div class="card summary blue-border">
+    <h4>System Efficiency</h4>
+    <h2>94%</h2>
+    <span class="positive">+2%</span>
+  </div>
+
+</div>
+
+<!-- SOIL MOISTURE CHART -->
+<div class="card section">
+  <h3>Soil Moisture Trends</h3>
+  <canvas id="soilChart"></canvas>
+</div>
+
+<!-- YIELD CHART -->
+<div class="card section">
+  <h3>Yield Performance (tons/hectare)</h3>
+  <canvas id="yieldChart"></canvas>
+</div>
+
+<!-- WATER USAGE -->
+<div class="card section">
+  <h3>Water Usage & Efficiency</h3>
+  <canvas id="waterChart"></canvas>
+</div>
+
+<!-- BOTTOM CARDS -->
+<div class="grid-3 section">
+
+  <div class="card performance green-glow">
+    <h4>Best Performing Field</h4>
+    <h2>Field North-A</h2>
+    <p>Yield 6.2 tons/hectare</p>
+  </div>
+
+  <div class="card performance blue-glow">
+    <h4>Irrigation Cycles</h4>
+    <h2>42 cycles</h2>
+    <p>This week</p>
+  </div>
+
+  <div class="card performance purple-glow">
+    <h4>Cost Savings</h4>
+    <h2>$1,840</h2>
+    <p>This month</p>
+  </div>
+
+</div>
+
+</main>
+
+<script src="assets/css/js/main.js"></script>
+<script src="assets/css/js/analytics.js"></script>
+
+</body>
+</html>

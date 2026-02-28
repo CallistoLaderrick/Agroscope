@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriSense - Field Management</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/global.css">
+<link rel="stylesheet" href="assets/css/header.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/field.css">
+
+</head>
+<body>
+
+<header class="main-header">
+  <div class="brand">AgriSense</div>
+
+  <nav class="nav-menu">
+    <a href="index.html" class="nav-link">Dashboard</a>
+    <a href="analytics.html" class="nav-link">Analytics</a>
+    <a href="crop.html" class="nav-link">Crop Intelligence</a>
+    <a href="field.html" class="nav-link">Field Management</a>
+    <a href="settings.html" class="nav-link">Settings</a>
+  </nav>
+
+  <div class="right-section">
+    <div>🚜</div>
+    <div class="avatar">JD</div>
+  </div>
+</header>
+
+<main class="container">
+
+<h1>Field Management</h1>
+<p class="subtitle">Manage fields, zones, and irrigation systems</p>
+
+<!-- FIELD SELECTION -->
+<div class="section">
+<h2>Select Field</h2>
+
+<div class="grid-4">
+
+  <div class="card field-card active-field">
+    <h3>North Field</h3>
+    <p>25 hectares</p>
+  </div>
+
+  <div class="card field-card">
+    <h3>South Field</h3>
+    <p>18 hectares</p>
+  </div>
+
+  <div class="card field-card">
+    <h3>East Field</h3>
+    <p>30 hectares</p>
+  </div>
+
+  <div class="card field-card">
+    <h3>West Field</h3>
+    <p>22 hectares</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ZONES -->
+<div class="section">
+<h2>Field Zones - North Field</h2>
+
+<div class="grid-4">
+
+  <div class="card zone-card">
+    <h4>Zone A</h4>
+    <p>Soil Moisture</p>
+    <h3>68%</h3>
+    <div class="progress">
+      <div class="progress-fill" style="width:68%"></div>
+    </div>
+  </div>
+
+  <div class="card zone-card warning-zone">
+    <h4>Zone B</h4>
+    <p>Soil Moisture</p>
+    <h3>45%</h3>
+    <div class="progress">
+      <div class="progress-fill" style="width:45%"></div>
+    </div>
+  </div>
+
+  <div class="card zone-card">
+    <h4>Zone C</h4>
+    <p>Soil Moisture</p>
+    <h3>72%</h3>
+    <div class="progress">
+      <div class="progress-fill" style="width:72%"></div>
+    </div>
+  </div>
+
+  <div class="card zone-card danger-zone">
+    <h4>Zone D</h4>
+    <p>Soil Moisture</p>
+    <h3>28%</h3>
+    <div class="progress">
+      <div class="progress-fill" style="width:28%"></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- IRRIGATION CONTROL -->
+<div class="card section">
+
+  <h3>Manual Irrigation Controls</h3>
+
+  <div class="control-row">
+    <span>Irrigation System</span>
+    <label class="switch">
+      <input type="checkbox" id="irrigationToggle" disabled>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="control-row">
+    <span>Automatic Mode</span>
+    <label class="switch">
+      <input type="checkbox" id="autoToggle" disabled>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="button-row">
+    <button id="startManual" class="btn-start">Start Manual</button>
+    <button id="stopAll" class="btn-stop">Stop All</button>
+  </div>
+
+  <div class="status-box" id="systemStatus">
+    System Status: <span class="status-off">OFF</span>
+  </div>
+
+</div>
+
+</div>
+  <div class="card">
+    <h3>Auto-Irrigation Rules</h3>
+
+    <div class="rule">
+      <h4>Soil Moisture Threshold</h4>
+      <p>Start irrigation when below 40%</p>
+    </div>
+
+    <div class="rule">
+      <h4>Weather Override</h4>
+      <p>Skip if rain probability > 70%</p>
+    </div>
+
+    <div class="rule">
+      <h4>Schedule</h4>
+      <p>Daily at 6:00 AM (if conditions met)</p>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- SENSOR TABLE -->
+<div class="section">
+<h2>Sensor Configuration</h2>
+
+<div class="card table-card">
+<table>
+<thead>
+<tr>
+<th>Sensor ID</th>
+<th>Zone</th>
+<th>Type</th>
+<th>Battery</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>s1</td>
+<td>Zone A</td>
+<td>Soil Moisture</td>
+<td>85%</td>
+<td><span class="badge online">Online</span></td>
+<td class="link">Configure</td>
+</tr>
+
+<tr>
+<td>s3</td>
+<td>Zone B</td>
+<td>Soil Moisture</td>
+<td>34%</td>
+<td><span class="badge warning">Warning</span></td>
+<td class="link">Configure</td>
+</tr>
+
+<tr>
+<td>s5</td>
+<td>Zone D</td>
+<td>Soil Moisture</td>
+<td>45%</td>
+<td><span class="badge offline">Offline</span></td>
+<td class="link">Configure</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+</div>
+
+</main>
+
+<script src="assets/css/js/main.js"></script>
+<script src="assets/css/js/field.js"></script>
+
+</body>
+</html>

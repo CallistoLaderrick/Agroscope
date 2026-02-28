@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriSense - Settings</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/settings.css">
+
+</head>
+
+<body>
+
+  <header class="main-header">
+    <div class="brand">AgriSense</div>
+
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Dashboard</a>
+      <a href="analytics.html" class="nav-link">Analytics</a>
+      <a href="crop.html" class="nav-link">Crop Intelligence</a>
+      <a href="field.html" class="nav-link">Field Management</a>
+      <a href="settings.html" class="nav-link">Settings</a>
+    </nav>
+
+    <div class="right-section">
+      <div>⚙</div>
+      <div class="avatar">JD</div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <h1>Settings & Alerts</h1>
+    <p class="subtitle">Configure system preferences and alert thresholds</p>
+
+    <!-- USER PROFILE -->
+    <div class="card section">
+      <h2>User Profile</h2>
+
+      <div class="grid-2">
+
+        <div>
+          <label>Full Name</label>
+          <input type="text" >
+        </div>
+
+        <div>
+          <label>Email</label>
+          <input type="email" >
+        </div>
+
+        <div>
+          <label>Phone Number</label>
+          <input type="text" >
+        </div>
+
+        <div>
+          <label>Farm Name</label>
+          <input type="text" >
+        </div>
+
+      </div>
+
+      <button class="btn btn-accent">Save Profile</button>
+    </div>
+
+    <!-- ALERT PREFERENCES -->
+    <div class="card section">
+      <h2>Alert Preferences</h2>
+
+      <div class="toggle-row">
+        <span>Critical Alerts</span>
+        <label class="switch">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <span>Warning Alerts</span>
+        <label class="switch">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <span>Email Notifications</span>
+        <label class="switch">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <span>SMS Notifications</span>
+        <label class="switch">
+          <input type="checkbox">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+    </div>
+
+    <!-- ALERT THRESHOLDS -->
+    <div class="card section">
+      <h2>Alert Thresholds</h2>
+
+      <div class="grid-2">
+
+        <div>
+          <label>Soil Moisture Critical (%)</label>
+          <input type="number" value="25">
+        </div>
+
+        <div>
+          <label>Soil Moisture Warning (%)</label>
+          <input type="number" value="40">
+        </div>
+
+        <div>
+          <label>Temperature High (°C)</label>
+          <input type="number" value="30">
+        </div>
+
+        <div>
+          <label>Temperature Low (°C)</label>
+          <input type="number" value="10">
+        </div>
+
+      </div>
+
+
+      <button class="btn btn-accent">Save Thresholds</button>
+    </div>
+
+    <!-- INTEGRATION SETTINGS -->
+    <div class="card section">
+      <h2>Integration Settings</h2>
+
+      <label>Weather API Key</label>
+      <input type="text" value="********************">
+
+      <label>IoT Hub Connection String</label>
+      <input type="text" value="************************************">
+
+      <button class="btn btn-accent">Save Settings</button>
+    </div>
+
+    <!-- SYSTEM HEALTH -->
+    <div class="section">
+      <h2>System Health</h2>
+
+      <div class="grid-4">
+
+        <div class="card health green-glow">
+          <h3>12/15</h3>
+          <p>Sensors Online</p>
+        </div>
+
+        <div class="card health yellow-glow">
+          <h3>2</h3>
+          <p>Low Battery</p>
+        </div>
+
+        <div class="card health blue-glow">
+          <h3>98%</h3>
+          <p>Data Sync</p>
+        </div>
+
+        <div class="card health green-glow">
+          <h3>99.8%</h3>
+          <p>System Uptime</p>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <script src="assets/css/js/main.js"></script>
+  <script src="assets/css/js/settings.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriSense - Dashboard</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+
+</head>
+
+<body>
+
+  <header class="main-header">
+    <div class="brand">AgriSense</div>
+
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Dashboard</a>
+      <a href="analytics.html" class="nav-link">Analytics</a>
+      <a href="crop.html" class="nav-link">Crop Intelligence</a>
+      <a href="field.html" class="nav-link">Field Management</a>
+      <a href="settings.html" class="nav-link">Settings</a>
+    </nav>
+
+    <div class="right-section">
+      <div>🔔</div>
+      <div class="avatar">JD</div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <h1>AgriSense Dashboard</h1>
+    <p class="subtitle">Real-time farm monitoring and control</p>
+
+    <!-- ALERT BOX --
+<div class="card alert-box">
+  <h3>⚠ Active Alerts</h3>
+  <ul>
+    <li>West Field: Soil moisture below critical threshold (22%)</li>
+    <li>South Field: Temperature exceeding optimal range</li>
+  </ul>
+</div>
+       -->
+
+    <!-- METRICS -->
+    <div class="grid-4 section">
+
+      <div class="card metric">
+        <span class="badge">Live</span>
+        <h2>
+          <span id="soil"></span>%
+        </h2>
+        <p>Soil Moisture</p>
+        <div class="toggle-row" style="margin-top: 10px; font-size: 0.8em; opacity: 0.8;">
+          <span>Simulate: <b><span id="soilStatus">Wet</span></b></span>
+          <label class="switch">
+            <input type="checkbox" id="soilToggle">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="progress">
+          <div class="progress-fill" id="soilprogress"></div>
+        </div>
+      </div>
+
+      <div class="card metric red">
+        <span class="badge">Live</span>
+        <h2><span id="temp"></span>°C</h2>
+        <p>Temperature</p>
+        <div class="progress">
+          <div class="progress-fill" id="temppercentage"></div>
+        </div>
+      </div>
+
+      <div class="card metric blue">
+        <span class="badge">Live</span>
+        <h2><span id="humidity"></span>%</h2>
+        <p>Humidity</p>
+        <div class="progress">
+          <div class="progress-fill" id="humiditypercentage"></div>
+        </div>
+      </div>
+
+      <div class="card metric purple">
+        <span class="badge">Forecast</span>
+        <h2><span id="todayHigh"></span></h2>
+        <p>Today's High</p>
+      </div>
+
+    </div>
+
+    <!-- IRRIGATION -->
+    <div class="grid-2 section">
+
+      <div class="card">
+        <h3>Irrigation System Control</h3>
+
+        <div class="toggle-row">
+          <span>Irrigation System</span>
+          <label class="switch">
+            <input type="checkbox" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="toggle-row">
+          <span>Automatic Mode</span>
+          <label class="switch">
+            <input type="checkbox" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="bar">
+          <span>Water Flow Rate</span>
+          <strong>49 L/min</strong>
+          <div class="progress">
+            <div class="progress-fill accent" style="width:70%"></div>
+          </div>
+        </div>
+
+        <div class="bar">
+          <span>System Pressure</span>
+          <strong>81 PSI</strong>
+          <div class="progress">
+            <div class="progress-fill purple-fill" style="width:85%"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="card">
+        <h3>Today's Schedule</h3>
+
+        <div class="schedule-item active">Zone C – 15 min (active)</div>
+
+        <div class="schedule-item">Zone D – 18 min (pending)</div>
+
+      </div>
+
+    </div>
+
+    <!-- FORECAST -->
+    <div class="card section">
+      <h3>7-Day Weather Forecast</h3>
+      <div class="forecast" id="forecastContainer">
+        Loading forecast...
+      </div>
+    </div>
+
+  </main>
+
+  <script src="assets/css/js/main.js"></script>
+  <script src="assets/css/js/dashboard.js"></script>
+
+</body>
+
+</html>
